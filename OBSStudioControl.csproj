@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{6177086B-B9B5-4644-A447-75ED77669EA4}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>OBSStudioControl</RootNamespace>
+    <AssemblyName>OBSStudioControl</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.4\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="SimHub.Plugins">
+      <HintPath>..\..\..\..\..\..\Program Files (x86)\SimHub\SimHub.Plugins.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Diagnostics\ApiScanner.cs" />
+    <Compile Include="Localization\LocalizationManager.cs" />
+    <Compile Include="Localization\Resources\Strings_enUS.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Strings_enUS.resx</DependentUpon>
+    </Compile>
+    <Compile Include="OBS\Events\RecordingEventHandler.cs" />
+    <Compile Include="OBS\Events\RecordingEvents.cs" />
+    <Compile Include="OBS\Events\RecordingStates.cs" />
+    <Compile Include="OBS\Events\SceneEventHandler.cs" />
+    <Compile Include="OBS\Events\SceneEvents.cs" />
+    <Compile Include="OBS\Events\StreamEventHandler.cs" />
+    <Compile Include="OBS\Events\StreamEvents.cs" />
+    <Compile Include="OBS\Events\StreamStates.cs" />
+    <Compile Include="OBS\Models\OBSAuthentication.cs" />
+    <Compile Include="OBS\Models\OBSHello.cs" />
+    <Compile Include="OBS\Models\OBSHelloData.cs" />
+    <Compile Include="OBS\Models\OBSHelloMessage.cs" />
+    <Compile Include="OBS\Models\OBSIdentifyMessage.cs" />
+    <Compile Include="OBS\Models\OBSMessage.cs" />
+    <Compile Include="OBS\Models\OBSRequestMessage.cs" />
+    <Compile Include="OBS\Models\OBSResponseMessage.cs" />
+    <Compile Include="OBS\Monitoring\StatsMonitor.cs" />
+    <Compile Include="OBS\OBSClient.cs" />
+    <Compile Include="OBS\OBSProtocol.cs" />
+    <Compile Include="OBS\Requests\OBSRequest.cs" />
+    <Compile Include="OBS\Requests\RecordingRequests.cs" />
+    <Compile Include="OBS\Requests\SceneRequests.cs" />
+    <Compile Include="OBS\Requests\StatsRequests.cs" />
+    <Compile Include="OBS\Requests\StreamRequests.cs" />
+    <Compile Include="OBS\Responses\OBSResponseRouter.cs" />
+    <Compile Include="OBS\Responses\RecordingResponseHandler.cs" />
+    <Compile Include="OBS\Responses\RecordingStatusResponse.cs" />
+    <Compile Include="OBS\Responses\SceneListResponse.cs" />
+    <Compile Include="OBS\Responses\SceneResponseHandler.cs" />
+    <Compile Include="OBS\Responses\StatsResponse.cs" />
+    <Compile Include="OBS\Responses\StatsResponseHandler.cs" />
+    <Compile Include="OBS\Responses\StreamResponseHandler.cs" />
+    <Compile Include="OBS\Responses\StreamStatusResponse.cs" />
+    <Compile Include="Plugin.cs" />
+    <Compile Include="Scenes\SceneSlotManager.cs" />
+    <Compile Include="Settings\OBSStudioControlSettings.cs" />
+    <Compile Include="SimHub\Actions\ActionNames.cs" />
+    <Compile Include="SimHub\Actions\SimHubActionHandler.cs" />
+    <Compile Include="SimHub\Properties\PropertyNames.cs" />
+    <Compile Include="SimHub\Properties\SimHubPropertyHandler.cs" />
+    <Compile Include="UI\Dialogs\ScenePickerDialog.xaml.cs">
+      <DependentUpon>ScenePickerDialog.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Dialogs\ScenePickerItem.cs" />
+    <Compile Include="UI\PluginSettings.xaml.cs">
+      <DependentUpon>PluginSettings.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Page Include="UI\Dialogs\ScenePickerDialog.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="UI\PluginSettings.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Localization\Resources\Strings_ptBR.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Resources\Strings_esES.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Resources\Strings_enUS.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Strings_enUS.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

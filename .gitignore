@@ -1,0 +1,40 @@
+# Visual Studio user-specific files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Visual Studio caches and generated files
+*.VC.db
+*.VC.VC.opendb
+*.cache
+*.log
+
+# NuGet packages and generated artifacts
+packages/
+*.nupkg
+*.snupkg
+
+# Test and coverage output
+TestResults/
+*.coverage
+*.coveragexml
+
+# Local publish output
+publish/
+*.Publish.xml
+*.pubxml.user
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NextScene" xml:space="preserve">
+    <value>Siguiente escena</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>Opciones</value>
+  </data>
+  <data name="PreviousScene" xml:space="preserve">
+    <value>Escena anterior</value>
+  </data>
+  <data name="SceneControls" xml:space="preserve">
+    <value>CONTROLES DE ESCENA</value>
+  </data>
+  <data name="OBSControls" xml:space="preserve">
+    <value>CONTROLES DE OBS</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>GENERAL</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Idioma</value>
+  </data>
+  <data name="Control" xml:space="preserve">
+    <value>Control</value>
+  </data>
+  <data name="Monitoring" xml:space="preserve">
+    <value>Monitorización</value>
+  </data>
+  <data name="About" xml:space="preserve">
+    <value>Acerca de</value>
+  </data>
+  <data name="OBSConnection" xml:space="preserve">
+    <value>CONEXIÓN CON OBS</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>Dirección</value>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>Puerto</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Contraseña</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Estado</value>
+  </data>
+  <data name="Connected" xml:space="preserve">
+    <value>Conectado</value>
+  </data>
+  <data name="Disconnected" xml:space="preserve">
+    <value>Desconectado</value>
+  </data>
+  <data name="InvalidPort" xml:space="preserve">
+    <value>Puerto no válido</value>
+  </data>
+  <data name="ConnectOBS" xml:space="preserve">
+    <value>Conectar con OBS</value>
+  </data>
+  <data name="DisconnectOBS" xml:space="preserve">
+    <value>Desconectar de OBS</value>
+  </data>
+  <data name="Scenes" xml:space="preserve">
+    <value>ESCENAS</value>
+  </data>
+  <data name="ChangeScene" xml:space="preserve">
+    <value>Cambiar escena</value>
+  </data>
+  <data name="StreamingSection" xml:space="preserve">
+    <value>STREAMING</value>
+  </data>
+  <data name="Time" xml:space="preserve">
+    <value>Tiempo</value>
+  </data>
+  <data name="DroppedFrames" xml:space="preserve">
+    <value>Fotogramas perdidos</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Desconocido</value>
+  </data>
+  <data name="Starting" xml:space="preserve">
+    <value>Iniciando...</value>
+  </data>
+  <data name="Streaming" xml:space="preserve">
+    <value>Transmitiendo</value>
+  </data>
+  <data name="Stopping" xml:space="preserve">
+    <value>Deteniendo...</value>
+  </data>
+  <data name="Stopped" xml:space="preserve">
+    <value>Detenido</value>
+  </data>
+  <data name="Reconnecting" xml:space="preserve">
+    <value>Reconectando...</value>
+  </data>
+  <data name="StartStream" xml:space="preserve">
+    <value>Iniciar streaming</value>
+  </data>
+  <data name="StopStream" xml:space="preserve">
+    <value>Detener streaming</value>
+  </data>
+  <data name="RecordingSection" xml:space="preserve">
+    <value>GRABACIÓN</value>
+  </data>
+  <data name="OutputFile" xml:space="preserve">
+    <value>Archivo de salida</value>
+  </data>
+  <data name="Recording" xml:space="preserve">
+    <value>Grabando</value>
+  </data>
+  <data name="Paused" xml:space="preserve">
+    <value>En pausa</value>
+  </data>
+  <data name="StartRecording" xml:space="preserve">
+    <value>Iniciar grabación</value>
+  </data>
+  <data name="StopRecording" xml:space="preserve">
+    <value>Detener grabación</value>
+  </data>
+  <data name="PauseRecording" xml:space="preserve">
+    <value>Pausar grabación</value>
+  </data>
+  <data name="ResumeRecording" xml:space="preserve">
+    <value>Reanudar grabación</value>
+  </data>
+  <data name="PluginName" xml:space="preserve">
+    <value>OBS Studio Control</value>
+  </data>
+  <data name="ProductSubtitle" xml:space="preserve">
+    <value>OBS Studio Control para SimHub</value>
+  </data>
+  <data name="PerformanceMonitoring" xml:space="preserve">
+    <value>MONITORIZACIÓN DEL RENDIMIENTO</value>
+  </data>
+  <data name="EnableMonitoring" xml:space="preserve">
+    <value>Activar monitorización</value>
+  </data>
+  <data name="UpdateInterval" xml:space="preserve">
+    <value>Intervalo de actualización</value>
+  </data>
+  <data name="OBSPerformance" xml:space="preserve">
+    <value>RENDIMIENTO DE OBS</value>
+  </data>
+  <data name="CPUUsage" xml:space="preserve">
+    <value>Uso de CPU</value>
+  </data>
+  <data name="MemoryUsage" xml:space="preserve">
+    <value>Uso de memoria</value>
+  </data>
+  <data name="AvailableDiskSpace" xml:space="preserve">
+    <value>Espacio disponible en disco</value>
+  </data>
+  <data name="ActiveFPS" xml:space="preserve">
+    <value>FPS activos</value>
+  </data>
+  <data name="AverageFrameRenderTime" xml:space="preserve">
+    <value>Tiempo medio de renderizado por fotograma</value>
+  </data>
+  <data name="RenderedFrames" xml:space="preserve">
+    <value>Fotogramas renderizados</value>
+  </data>
+  <data name="RenderSkippedFrames" xml:space="preserve">
+    <value>Fotogramas omitidos en el renderizado</value>
+  </data>
+  <data name="OutputFrames" xml:space="preserve">
+    <value>Fotogramas de salida</value>
+  </data>
+  <data name="OutputSkippedFrames" xml:space="preserve">
+    <value>Fotogramas omitidos en la salida</value>
+  </data>
+  <data name="MetricUnavailable" xml:space="preserve">
+    <value>{0}: --</value>
+  </data>
+  <data name="SystemDefault" xml:space="preserve">
+    <value>Predeterminado del sistema</value>
+  </data>
+  <data name="EnglishLanguage" xml:space="preserve">
+    <value>Inglés</value>
+  </data>
+  <data name="PortugueseBrazil" xml:space="preserve">
+    <value>Português (Brasil)</value>
+  </data>
+  <data name="RecordingToggle" xml:space="preserve">
+    <value>Alternar grabación</value>
+  </data>
+  <data name="PauseResumeRecording" xml:space="preserve">
+    <value>Pausar / reanudar grabación</value>
+  </data>
+  <data name="StreamingToggle" xml:space="preserve">
+    <value>Alternar streaming</value>
+  </data>
+  <data name="SceneSlot" xml:space="preserve">
+    <value>Escena {0}</value>
+  </data>
+  <data name="VersionFormat" xml:space="preserve">
+    <value>Versión {0}</value>
+  </data>
+  <data name="IntegrationDescription" xml:space="preserve">
+    <value>Integración entre SimHub y OBS Studio mediante OBS WebSocket.</value>
+  </data>
+  <data name="Version1Features" xml:space="preserve">
+    <value>Funciones de la versión 1</value>
+  </data>
+  <data name="Version1FeaturesDescription" xml:space="preserve">
+    <value>• Conexión y autenticación con OBS WebSocket
+• Control de escenas
+• Control y estado del streaming
+• Monitorización de la reconexión del streaming
+• Control, pausa y reanudación de la grabación
+• Monitorización opcional del rendimiento de OBS
+• Registro de diagnóstico integrado</value>
+  </data>
+  <data name="ShowLog" xml:space="preserve">
+    <value>Mostrar registro</value>
+  </data>
+  <data name="ClearLog" xml:space="preserve">
+    <value>Limpiar registro</value>
+  </data>
+  <data name="OBSLog" xml:space="preserve">
+    <value>Registro de OBS</value>
+  </data>
+  <data name="SelectScene" xml:space="preserve">
+    <value>Seleccionar escena</value>
+  </data>
+  <data name="ChooseSceneForSlot" xml:space="preserve">
+    <value>Elige la escena de OBS asignada a este slot.</value>
+  </data>
+  <data name="ClearSlot" xml:space="preserve">
+    <value>Limpiar slot</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>Seleccionar</value>
+  </data>
+  <data name="SceneListUnavailableMessage" xml:space="preserve">
+    <value>OBS no está conectado o la lista de escenas aún no está disponible.
+
+Conéctate a OBS antes de seleccionar una escena.</value>
+  </data>
+  <data name="AssignedToScene" xml:space="preserve">
+    <value>Asignada a la escena {0}</value>
+  </data>
+  <data name="SceneAlreadyAssignedMessage" xml:space="preserve">
+    <value>Esta escena ya está asignada a otro slot.</value>
+  </data>
+  <data name="DoubleClickSelectScene" xml:space="preserve">
+    <value>Haz doble clic para seleccionar una escena</value>
+  </data>
+  <data name="DoubleClickChangeScene" xml:space="preserve">
+    <value>Haz doble clic para cambiar la escena</value>
+  </data>
+  <data name="SceneUnavailableFormat" xml:space="preserve">
+    <value>{0} (No disponible)</value>
+  </data>
+  <data name="SceneNotFoundTooltip" xml:space="preserve">
+    <value>No se encontró la escena en OBS. Haz doble clic para cambiarla.</value>
+  </data>
+  <data name="SpanishLanguage" xml:space="preserve">
+    <value>Español</value>
+  </data>
+</root>

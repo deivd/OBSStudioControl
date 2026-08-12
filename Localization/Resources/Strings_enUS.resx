@@ -1,0 +1,381 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NextScene" xml:space="preserve">
+    <value>Next Scene</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>Options</value>
+  </data>
+  <data name="PreviousScene" xml:space="preserve">
+    <value>Previous Scene</value>
+  </data>
+  <data name="SceneControls" xml:space="preserve">
+    <value>SCENE CONTROLS</value>
+  </data>
+  <data name="OBSControls" xml:space="preserve">
+  <value>OBS CONTROLS</value>
+</data>
+  <data name="General" xml:space="preserve">
+    <value>GENERAL</value>
+  </data>
+
+  <data name="Language" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="Control" xml:space="preserve">
+    <value>Control</value>
+  </data>
+  <data name="Monitoring" xml:space="preserve">
+    <value>Monitoring</value>
+  </data>
+  <data name="About" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="OBSConnection" xml:space="preserve">
+    <value>OBS CONNECTION</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>Address</value>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Connected" xml:space="preserve">
+    <value>Connected</value>
+  </data>
+  <data name="Disconnected" xml:space="preserve">
+    <value>Disconnected</value>
+  </data>
+  <data name="InvalidPort" xml:space="preserve">
+    <value>Invalid port</value>
+  </data>
+  <data name="ConnectOBS" xml:space="preserve">
+    <value>Connect OBS</value>
+  </data>
+  <data name="DisconnectOBS" xml:space="preserve">
+    <value>Disconnect OBS</value>
+  </data>
+  <data name="Scenes" xml:space="preserve">
+    <value>SCENES</value>
+  </data>
+  <data name="ChangeScene" xml:space="preserve">
+    <value>Change Scene</value>
+  </data>
+  <data name="StreamingSection" xml:space="preserve">
+    <value>STREAMING</value>
+  </data>
+  <data name="Time" xml:space="preserve">
+    <value>Time</value>
+  </data>
+  <data name="DroppedFrames" xml:space="preserve">
+    <value>Dropped Frames</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Unknown</value>
+  </data>
+  <data name="Starting" xml:space="preserve">
+    <value>Starting...</value>
+  </data>
+  <data name="Streaming" xml:space="preserve">
+    <value>Streaming</value>
+  </data>
+  <data name="Stopping" xml:space="preserve">
+    <value>Stopping...</value>
+  </data>
+  <data name="Stopped" xml:space="preserve">
+    <value>Stopped</value>
+  </data>
+  <data name="Reconnecting" xml:space="preserve">
+    <value>Reconnecting...</value>
+  </data>
+  <data name="StartStream" xml:space="preserve">
+    <value>Start Stream</value>
+  </data>
+  <data name="StopStream" xml:space="preserve">
+    <value>Stop Stream</value>
+  </data>
+  <data name="RecordingSection" xml:space="preserve">
+    <value>RECORDING</value>
+  </data>
+  <data name="OutputFile" xml:space="preserve">
+    <value>Output File</value>
+  </data>
+  <data name="Recording" xml:space="preserve">
+    <value>Recording</value>
+  </data>
+  <data name="Paused" xml:space="preserve">
+    <value>Paused</value>
+  </data>
+  <data name="StartRecording" xml:space="preserve">
+    <value>Start Recording</value>
+  </data>
+  <data name="StopRecording" xml:space="preserve">
+    <value>Stop Recording</value>
+  </data>
+  <data name="PauseRecording" xml:space="preserve">
+    <value>Pause Recording</value>
+  </data>
+  <data name="ResumeRecording" xml:space="preserve">
+    <value>Resume Recording</value>
+  </data>
+  <data name="PluginName" xml:space="preserve">
+    <value>OBS Studio Control</value>
+  </data>
+  <data name="ProductSubtitle" xml:space="preserve">
+    <value>OBS Studio Control for SimHub</value>
+  </data>
+  <data name="PerformanceMonitoring" xml:space="preserve">
+    <value>PERFORMANCE MONITORING</value>
+  </data>
+  <data name="EnableMonitoring" xml:space="preserve">
+    <value>Enable Monitoring</value>
+  </data>
+  <data name="UpdateInterval" xml:space="preserve">
+    <value>Update Interval</value>
+  </data>
+  <data name="OBSPerformance" xml:space="preserve">
+    <value>OBS PERFORMANCE</value>
+  </data>
+  <data name="CPUUsage" xml:space="preserve">
+    <value>CPU Usage</value>
+  </data>
+  <data name="MemoryUsage" xml:space="preserve">
+    <value>Memory Usage</value>
+  </data>
+  <data name="AvailableDiskSpace" xml:space="preserve">
+    <value>Available Disk Space</value>
+  </data>
+  <data name="ActiveFPS" xml:space="preserve">
+    <value>Active FPS</value>
+  </data>
+  <data name="AverageFrameRenderTime" xml:space="preserve">
+    <value>Average Frame Render Time</value>
+  </data>
+  <data name="RenderedFrames" xml:space="preserve">
+    <value>Rendered Frames</value>
+  </data>
+  <data name="RenderSkippedFrames" xml:space="preserve">
+    <value>Render Skipped Frames</value>
+  </data>
+  <data name="OutputFrames" xml:space="preserve">
+    <value>Output Frames</value>
+  </data>
+  <data name="OutputSkippedFrames" xml:space="preserve">
+    <value>Output Skipped Frames</value>
+  </data>
+  <data name="MetricUnavailable" xml:space="preserve">
+    <value>{0}: --</value>
+  </data>
+  <data name="SystemDefault" xml:space="preserve">
+    <value>System Default</value>
+  </data>
+  <data name="EnglishLanguage" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="PortugueseBrazil" xml:space="preserve">
+    <value>Português (Brasil)</value>
+  </data>
+  <data name="RecordingToggle" xml:space="preserve">
+    <value>Recording Toggle</value>
+  </data>
+  <data name="PauseResumeRecording" xml:space="preserve">
+    <value>Pause / Resume Recording</value>
+  </data>
+  <data name="StreamingToggle" xml:space="preserve">
+    <value>Streaming Toggle</value>
+  </data>
+  <data name="SceneSlot" xml:space="preserve">
+    <value>Scene {0}</value>
+  </data>
+  <data name="VersionFormat" xml:space="preserve">
+    <value>Version {0}</value>
+  </data>
+  <data name="IntegrationDescription" xml:space="preserve">
+    <value>Integration between SimHub and OBS Studio using OBS WebSocket.</value>
+  </data>
+  <data name="Version1Features" xml:space="preserve">
+    <value>Version 1 Features</value>
+  </data>
+  <data name="Version1FeaturesDescription" xml:space="preserve">
+    <value>• OBS WebSocket connection and authentication
+• Scene control
+• Streaming control and status
+• Stream reconnection monitoring
+• Recording control, pause and resume
+• Optional OBS performance monitoring
+• Integrated diagnostic log</value>
+  </data>
+  <data name="ShowLog" xml:space="preserve">
+    <value>Show Log</value>
+  </data>
+  <data name="ClearLog" xml:space="preserve">
+    <value>Clear Log</value>
+  </data>
+  <data name="OBSLog" xml:space="preserve">
+    <value>OBS Log</value>
+  </data>
+  <data name="SelectScene" xml:space="preserve">
+    <value>Select Scene</value>
+  </data>
+  <data name="ChooseSceneForSlot" xml:space="preserve">
+    <value>Choose the OBS scene assigned to this slot.</value>
+  </data>
+  <data name="ClearSlot" xml:space="preserve">
+    <value>Clear Slot</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>Select</value>
+  </data>
+  <data name="SceneListUnavailableMessage" xml:space="preserve">
+    <value>OBS is not connected or the scene list is not available yet.
+
+Connect to OBS before selecting a scene.</value>
+  </data>
+  <data name="AssignedToScene" xml:space="preserve">
+    <value>Assigned to Scene {0}</value>
+  </data>
+  <data name="SceneAlreadyAssignedMessage" xml:space="preserve">
+    <value>This scene is already assigned to another slot.</value>
+  </data>
+  <data name="DoubleClickSelectScene" xml:space="preserve">
+    <value>Double-click to select a scene</value>
+  </data>
+  <data name="DoubleClickChangeScene" xml:space="preserve">
+    <value>Double-click to change a scene</value>
+  </data>
+  <data name="SceneUnavailableFormat" xml:space="preserve">
+    <value>{0} (Unavailable)</value>
+  </data>
+  <data name="SceneNotFoundTooltip" xml:space="preserve">
+    <value>Scene not found in OBS. Double-click to change the scene.</value>
+  </data>
+  <data name="SpanishLanguage" xml:space="preserve">
+    <value>Español</value>
+  </data>
+</root>

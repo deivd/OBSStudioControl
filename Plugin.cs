@@ -1,0 +1,189 @@
+﻿using OBSStudioControl.Diagnostics;
+using OBSStudioControl.OBS;
+using OBSStudioControl.Scenes;
+using OBSStudioControl.Settings;
+using OBSStudioControl.SimHub.Actions;
+using OBSStudioControl.SimHub.Properties;
+using OBSStudioControl.UI;
+using SimHub.Plugins;
+using System.Linq;
+using System.Windows.Controls;
+using OBSStudioControl.Localization;
+
+
+namespace OBSStudioControl
+{
+    [PluginName("OBS Studio Control")]
+    [PluginDescription("OBS Studio control and monitoring for SimHub")]
+    [PluginAuthor("Deivd Arantes")]
+
+
+    public class Plugin :
+        IPlugin,
+        IWPFSettings,
+        ISettingPlugin
+    {
+        public PluginManager PluginManager { get; set; }
+
+        public OBSClient OBSClient { get; private set; }
+
+
+        private SimHubPropertyHandler propertyHandler;
+        private SimHubActionHandler actionHandler;
+
+
+
+        public OBSStudioControlSettings Settings
+        {
+            get;
+            private set;
+        }
+
+        public SceneSlotManager SceneSlotManager
+        {
+            get;
+            private set;
+        }
+
+
+        public void Init(PluginManager pluginManager)
+        {
+            PluginManager = pluginManager;
+
+            Settings =
+                this.ReadCommonSettings(
+                    "OBSStudioControl",
+                    () =>
+                        new OBSStudioControlSettings()
+                );
+
+            Settings.EnsureSceneSlotCount();
+
+            LocalizationManager.SetLanguage(
+                Settings.Language
+            );
+
+            SceneSlotManager =
+                new SceneSlotManager(
+                    Settings
+                );
+
+
+            OBSClient = new OBSClient();
+
+            OBSClient.ConnectionChanged +=
+                OBSClient_ConnectionChanged;
+
+            OBSClient.SceneListReceived +=
+                OBSClient_SceneListReceived;
+
+
+
+            propertyHandler =
+                new SimHubPropertyHandler(
+                    pluginManager,
+                    OBSClient,
+                    GetType()
+                );
+
+            propertyHandler.Initialize();
+
+
+            actionHandler =
+                new SimHubActionHandler(
+                    pluginManager,
+                    OBSClient,
+                    SceneSlotManager,
+                    GetType()
+                );
+
+            actionHandler.Initialize();
+
+            // TEMPORÁRIO - documentação da API do Simhub
+            //ApiScanner.GenerateFullReport();
+        }
+
+
+        public void End(
+            PluginManager pluginManager)
+        {
+            SaveSettings();
+
+            actionHandler?.Dispose();
+
+            propertyHandler?.Dispose();
+
+            if (OBSClient != null)
+            {
+                OBSClient.ConnectionChanged -=
+                    OBSClient_ConnectionChanged;
+
+                OBSClient.SceneListReceived -=
+                    OBSClient_SceneListReceived;
+
+                OBSClient.Disconnect();
+            }
+        }
+
+
+        public Control GetWPFSettingsControl(
+            PluginManager pluginManager)
+        {
+            return new PluginSettings(this);
+        }
+
+
+        public void SaveSettings()
+        {
+            this.SaveCommonSettings(
+                "OBSStudioControl",
+                Settings
+            );
+        }
+
+
+        private void OBSClient_SceneListReceived(
+            object sender,
+            OBS.Responses.SceneListResponse sceneList)
+        {
+            if (sceneList?.scenes == null)
+            {
+                SceneSlotManager.UpdateAvailableScenes(
+                    null
+                );
+
+                return;
+            }
+
+            SceneSlotManager.UpdateAvailableScenes(
+                sceneList.scenes
+                    .Where(
+                        scene =>
+                            scene != null
+                            && !string.IsNullOrWhiteSpace(
+                                scene.sceneName
+                            )
+                    )
+                    .Select(
+                        scene =>
+                            scene.sceneName
+                    )
+            );
+        }
+
+
+        private void OBSClient_ConnectionChanged(
+            object sender,
+            System.EventArgs e)
+        {
+            if (!OBSClient.Connected)
+            {
+                SceneSlotManager.ClearAvailableScenes();
+            }
+        }
+
+
+
+
+    }
+}
