@@ -11,6 +11,7 @@ using System;
 using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Controls;
+using System.Windows.Media;
 using OBSStudioControl.Localization;
 
 
@@ -23,10 +24,17 @@ namespace OBSStudioControl
 
     public class Plugin :
         IPlugin,
-        IWPFSettings,
+        IWPFSettingsV2,
         ISettingPlugin
     {
         public PluginManager PluginManager { get; set; }
+
+        public ImageSource PictureIcon =>
+            this.ToIcon(
+                Properties.Resources.PluginMenuIcon
+            );
+
+        public string LeftMenuTitle => null;
 
         public OBSClient OBSClient { get; private set; }
 
