@@ -378,4 +378,40 @@ Connect to OBS before selecting a scene.</value>
   <data name="SpanishLanguage" xml:space="preserve">
     <value>Español</value>
   </data>
+  <data name="CheckingForUpdates" xml:space="preserve">
+    <value>Checking for updates...</value>
+  </data>
+  <data name="UpdateCheckUnavailable" xml:space="preserve">
+    <value>Update status unavailable.</value>
+  </data>
+  <data name="UpToDate" xml:space="preserve">
+    <value>You're up to date.</value>
+  </data>
+  <data name="UpdateAvailableHeaderFormat" xml:space="preserve">
+    <value>{0} available</value>
+  </data>
+  <data name="UpdateAvailableAboutFormat" xml:space="preserve">
+    <value>New version available: {0}</value>
+  </data>
+  <data name="UpdateDialogTitle" xml:space="preserve">
+    <value>Update Available</value>
+  </data>
+  <data name="CurrentVersion" xml:space="preserve">
+    <value>Current version</value>
+  </data>
+  <data name="NewVersion" xml:space="preserve">
+    <value>New version</value>
+  </data>
+  <data name="ReleaseNotes" xml:space="preserve">
+    <value>Release Notes</value>
+  </data>
+  <data name="OpenGitHubRelease" xml:space="preserve">
+    <value>Open Release on GitHub</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="NoReleaseNotes" xml:space="preserve">
+    <value>No release notes provided.</value>
+  </data>
 </root>

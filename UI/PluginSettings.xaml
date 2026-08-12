@@ -269,9 +269,23 @@
                     BorderThickness="1"
                     CornerRadius="4">
 
-                <TextBlock x:Name="HeaderVersionText"
-                           Text="v"
-                           FontWeight="SemiBold"/>
+                <StackPanel Orientation="Horizontal">
+
+                    <TextBlock x:Name="HeaderVersionText"
+                               Text="v"
+                               FontWeight="SemiBold"/>
+
+                    <TextBlock x:Name="HeaderUpdateLinkText"
+                               Margin="10,0,0,0"
+                               Visibility="Collapsed">
+
+                        <Hyperlink Click="UpdateLink_Click">
+                            <Run x:Name="HeaderUpdateVersionRun"/>
+                        </Hyperlink>
+
+                    </TextBlock>
+
+                </StackPanel>
 
             </Border>
 
@@ -1470,7 +1484,22 @@
                                        Text="Version"
                                        FontSize="14"
                                        Opacity="0.70"
+                                       Margin="0,0,0,4"/>
+
+                            <TextBlock x:Name="AboutUpdateStatusText"
+                                       Text="Checking for updates..."
+                                       Opacity="0.70"
                                        Margin="0,0,0,25"/>
+
+                            <TextBlock x:Name="AboutUpdateLinkText"
+                                       Margin="0,0,0,25"
+                                       Visibility="Collapsed">
+
+                                <Hyperlink Click="UpdateLink_Click">
+                                    <Run x:Name="AboutUpdateVersionRun"/>
+                                </Hyperlink>
+
+                            </TextBlock>
 
                             <TextBlock x:Name="AboutTitleText"
                                        Text="About"

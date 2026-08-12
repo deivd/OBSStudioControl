@@ -2,6 +2,7 @@
 using OBSStudioControl.Localization;
 using OBSStudioControl.OBS.Events;
 using OBSStudioControl.UI.Dialogs;
+using OBSStudioControl.Updates;
 using SimHub.Plugins;
 using System;
 using System.Linq;
@@ -47,6 +48,9 @@ namespace OBSStudioControl.UI
             InitializeComponent();
 
             this.plugin = plugin;
+
+            plugin.UpdateCheckCompleted +=
+                Plugin_UpdateCheckCompleted;
 
             pluginVersion =
                 Assembly.GetExecutingAssembly()
@@ -450,6 +454,133 @@ namespace OBSStudioControl.UI
                 );
 
             UpdateAllSceneSlotTexts();
+
+            UpdateUpdateUI();
+        }
+
+
+        private void Plugin_UpdateCheckCompleted(
+            object sender,
+            EventArgs e)
+        {
+            Dispatcher.Invoke(() =>
+            {
+                UpdateUpdateUI();
+            });
+        }
+
+
+        private void UpdateUpdateUI()
+        {
+            UpdateCheckResult result =
+                plugin.UpdateCheckResult;
+
+            HeaderUpdateLinkText.Visibility =
+                Visibility.Collapsed;
+
+            AboutUpdateLinkText.Visibility =
+                Visibility.Collapsed;
+
+            AboutUpdateStatusText.Visibility =
+                Visibility.Visible;
+
+            if (result == null)
+            {
+                AboutUpdateStatusText.Text =
+                    LocalizationManager.Get(
+                        "CheckingForUpdates"
+                    );
+
+                return;
+            }
+
+            if (!result.CheckSucceeded)
+            {
+                AboutUpdateStatusText.Text =
+                    LocalizationManager.Get(
+                        "UpdateCheckUnavailable"
+                    );
+
+                return;
+            }
+
+            if (!result.UpdateAvailable)
+            {
+                AboutUpdateStatusText.Text =
+                    LocalizationManager.Get(
+                        "UpToDate"
+                    );
+
+                return;
+            }
+
+            string latestVersion =
+                string.IsNullOrWhiteSpace(
+                    result.TagName
+                )
+                ? FormatVersion(
+                    result.LatestVersion
+                )
+                : result.TagName;
+
+            HeaderUpdateVersionRun.Text =
+                LocalizationManager.Get(
+                    "UpdateAvailableHeaderFormat",
+                    latestVersion
+                );
+
+            AboutUpdateVersionRun.Text =
+                LocalizationManager.Get(
+                    "UpdateAvailableAboutFormat",
+                    latestVersion
+                );
+
+            HeaderUpdateLinkText.Visibility =
+                Visibility.Visible;
+
+            AboutUpdateStatusText.Visibility =
+                Visibility.Collapsed;
+
+            AboutUpdateLinkText.Visibility =
+                Visibility.Visible;
+        }
+
+
+        private void UpdateLink_Click(
+            object sender,
+            RoutedEventArgs e)
+        {
+            UpdateCheckResult result =
+                plugin.UpdateCheckResult;
+
+            if (result == null ||
+                !result.UpdateAvailable)
+            {
+                return;
+            }
+
+            UpdateDialog dialog =
+                new UpdateDialog(
+                    result
+                );
+
+            dialog.Owner =
+                Window.GetWindow(this);
+
+            dialog.ShowDialog();
+        }
+
+
+        private static string FormatVersion(
+            Version version)
+        {
+            if (version == null)
+            {
+                return "--";
+            }
+
+            return
+                $"v{version.Major}.{version.Minor}.{version.Build}";
         }
 
 

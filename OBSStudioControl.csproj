@@ -102,9 +102,14 @@
       <DependentUpon>ScenePickerDialog.xaml</DependentUpon>
     </Compile>
     <Compile Include="UI\Dialogs\ScenePickerItem.cs" />
+    <Compile Include="UI\Dialogs\UpdateDialog.xaml.cs">
+      <DependentUpon>UpdateDialog.xaml</DependentUpon>
+    </Compile>
     <Compile Include="UI\PluginSettings.xaml.cs">
       <DependentUpon>PluginSettings.xaml</DependentUpon>
     </Compile>
+    <Compile Include="Updates\GitHubReleaseChecker.cs" />
+    <Compile Include="Updates\UpdateCheckResult.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
@@ -113,6 +118,9 @@
     </Page>
     <Page Include="UI\PluginSettings.xaml">
       <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="UI\Dialogs\UpdateDialog.xaml">
       <Generator>MSBuild:Compile</Generator>
     </Page>
   </ItemGroup>

@@ -378,4 +378,40 @@ Conecte-se ao OBS antes de selecionar uma cena.</value>
 	<data name="SpanishLanguage" xml:space="preserve">
   <value>Español</value>
 </data>
+	<data name="CheckingForUpdates" xml:space="preserve">
+  <value>Verificando atualizações...</value>
+</data>
+	<data name="UpdateCheckUnavailable" xml:space="preserve">
+  <value>Status da atualização indisponível.</value>
+</data>
+	<data name="UpToDate" xml:space="preserve">
+  <value>Você está usando a versão mais recente.</value>
+</data>
+	<data name="UpdateAvailableHeaderFormat" xml:space="preserve">
+  <value>{0} disponível</value>
+</data>
+	<data name="UpdateAvailableAboutFormat" xml:space="preserve">
+  <value>Nova versão disponível: {0}</value>
+</data>
+	<data name="UpdateDialogTitle" xml:space="preserve">
+  <value>Atualização Disponível</value>
+</data>
+	<data name="CurrentVersion" xml:space="preserve">
+  <value>Versão atual</value>
+</data>
+	<data name="NewVersion" xml:space="preserve">
+  <value>Nova versão</value>
+</data>
+	<data name="ReleaseNotes" xml:space="preserve">
+  <value>Notas da Versão</value>
+</data>
+	<data name="OpenGitHubRelease" xml:space="preserve">
+  <value>Abrir Release no GitHub</value>
+</data>
+	<data name="Close" xml:space="preserve">
+  <value>Fechar</value>
+</data>
+	<data name="NoReleaseNotes" xml:space="preserve">
+  <value>Nenhuma nota de versão disponível.</value>
+</data>
 </root>

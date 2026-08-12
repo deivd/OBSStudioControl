@@ -5,8 +5,11 @@ using OBSStudioControl.Settings;
 using OBSStudioControl.SimHub.Actions;
 using OBSStudioControl.SimHub.Properties;
 using OBSStudioControl.UI;
+using OBSStudioControl.Updates;
 using SimHub.Plugins;
+using System;
 using System.Linq;
+using System.Threading.Tasks;
 using System.Windows.Controls;
 using OBSStudioControl.Localization;
 
@@ -26,6 +29,14 @@ namespace OBSStudioControl
         public PluginManager PluginManager { get; set; }
 
         public OBSClient OBSClient { get; private set; }
+
+        public UpdateCheckResult UpdateCheckResult
+        {
+            get;
+            private set;
+        }
+
+        public event EventHandler UpdateCheckCompleted;
 
 
         private SimHubPropertyHandler propertyHandler;
@@ -99,6 +110,8 @@ namespace OBSStudioControl
 
             actionHandler.Initialize();
 
+            _ = CheckForUpdatesAsync();
+
             // TEMPORÁRIO - documentação da API do Simhub
             //ApiScanner.GenerateFullReport();
         }
@@ -139,6 +152,26 @@ namespace OBSStudioControl
                 "OBSStudioControl",
                 Settings
             );
+        }
+
+
+        private async Task CheckForUpdatesAsync()
+        {
+            try
+            {
+                UpdateCheckResult =
+                    await GitHubReleaseChecker.CheckAsync()
+                        .ConfigureAwait(false);
+
+                UpdateCheckCompleted?.Invoke(
+                    this,
+                    EventArgs.Empty
+                );
+            }
+            catch
+            {
+                // Update checks must never affect plugin startup.
+            }
         }
 
 
